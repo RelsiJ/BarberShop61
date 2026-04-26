@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarberShopGolovka</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+   margin: 0;
+   padding: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%; 
+}
+
+.gradik {
+background: rgba(1, 1, 1, 1.0);
+background: linear-gradient(135deg, rgba(1, 1, 1, 1.0), rgba(118, 118, 118, 1.0));
+width: 100%;
+height: 100%;
+min-height: 2330px;
+}
+
+.container {
+    width: 2100px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 50px;
+}
+
+span.logo {
+    text-transform: uppercase;
+    font-size: 29px;
+    font-weight: 900;
+    color: #e9c664;
+}
+
+header nav {
+    float: right;
+    width: 70%;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+header nav ul li a {
+    color: #fff;
+}
+
+header nav ul li:not(.active):not(.btn)a:hover {
+    border-bottom: 5px solid #E9C664;
+}
+
+.hero {
+    padding-bottom: 100px;
+}
+
+.hero img {
+position: absolute;
+  top: 400px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/*услуги*/
+
+.container_services h4 {
+    position: absolute;
+  top: 950px;
+  left: 50%;
+  transform: translate(-35%, -50%);
+    font-weight: 400;
+    font-size: 19px;
+    color: #E9C664;
+}
+
+.uslugi .EXPLORE-NOW {
+    color: #E9C664;
+    border-radius: 1px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #E9C664;
+    padding: 12px 12px;
+    position: absolute;
+        top: 1900px; 
+        right: 50%;
+        transform: translate(-290px, -40%);
+    display: block;
+}
+
+.container_services h3 {
+position: absolute;
+  top: 1000px;
+  left: 50%;
+  transform: translate(-40%, -50%);
+font-size: 50px;
+}
+
+.block img {
+position: absolute;
+  top: 1400px;
+  left: 50%;
+  transform: translate(-100%, -40%);    
+}
+
+.price {
+    position: absolute;
+    top: 2150px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1200px;
+    height: auto;
+}
+
+.price h5 {
+    color: #E9C664;
+    font-size: 24px;
+    font-weight: 400;
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+
+.otzyv {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    right: -11%;
+}
+
+.zapis {
+position: absolute;
+     top: 3670px;
+     font-size: 30px;
+     font-weight: 600;
+     left: 50%;
+    transform: translate(-50% , 0);
+border-radius: 15px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #E9C664;
+    padding: 12px 12px;  
+    background-color: #E9C664; 
+    transition: all 500ms ease; 
+}
+
+.zapis:hover {
+    background-color: #7a5c00;
+
+}
+
+.zapis a {
+    color: #fff;
+}
+
+.end {
+    position: absolute;
+    top: 3800px;
+    width: 100%;
+    height: auto;
+    right: -11.5%;
+}
+    </style>
+</head>
+
+<body>
+<div class="gradik">
+  <header class="container">
+    <span class="logo">GOLOVKA</span>
+    <nav >
+        <ul>
+            <li class="active"><a href="#">Home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li class="btn"><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+  </header>
+  
+  <div class="hero">
+    <img src="img/Logo1.svg" alt="">
+  </div>
+  <div class="container_services">
+    <h3>SERVICES</h3>
+    <h4>OUR TREATMENT</h4>
+
+    <div class="uslugi">
+      <div class="block">
+        <img src="img/Cards.svg" alt="">
+        <a href="#"class="EXPLORE-NOW">EXPLORE NOW</a>
+      </div>
+    </div>
+  </div>
+ </div>
+ <div>
+  <div class="price">
+    <h5>PRICE</h5>
+   <img src="img/Price.svg" alt="">
+  </div>
+  <div class="otzyv">
+    <img src="img/Barbers.svg" alt="">
+  </div>
+  <div class="zapis">
+    <a href="https://tally.so/r/b52KWE">ЗАПИСЬ</a>
+  </div>
+  <div class="end">
+    <img src="img/End.svg" alt="">
+  </div>
+ </div>
+</body>
+</html>
